@@ -1,0 +1,18 @@
+.Number_cod {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.Number_input {
+  width: 55px;
+  height: 55px;
+  border-radius: 8px;
+  border: 1px solid #E5E7EB;
+  outline: none;
+  font-size: 35px;
+  padding-left: 12px;
+  margin-bottom: 4px;
+  margin-bottom: 20px;
+}

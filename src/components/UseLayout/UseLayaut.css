@@ -1,0 +1,189 @@
+.UseLayaut {
+  display: flex;
+  height: 100%;
+  width: 100%;
+  position: relative;
+}
+
+
+.asaid {
+  width: 300px;
+  height: 100vh;
+  background-color: #1C2536;
+  padding: 8px 16px;
+  overflow-y: scroll;
+  overflow-x: hidden;
+  position: absolute;
+  transition: 1s;
+}
+
+.bar {
+  width: 60px;
+  height: 100vh;
+  background-color: #1C2536;
+  overflow-y: scroll;
+  overflow-x: hidden;
+  position: absolute;
+  transition: 1s;
+}
+
+
+.barP {
+  display: none;
+}
+
+::-webkit-scrollbar {
+  width: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background-color: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: rgb(188, 169, 169);
+  border-radius: 10px;
+}
+
+.main-content {
+  width: calc(100% - 300px);
+  height: 100vh;
+  background-color: #ffff;
+  padding: 16px;
+  position: absolute;
+  top: 0;
+  right: 0;
+  overflow-x: hidden;
+  overflow-y: scroll;
+  transition: 1s;
+}
+
+.mainBarContent {
+  width: calc(100% - 60px);
+  height: 100vh;
+  background-color: #ffff;
+  padding: 16px;
+  position: absolute;
+  top: 0;
+  right: 0;
+  overflow-x: hidden;
+  overflow-y: scroll;
+  transition: 1s;
+}
+
+.UseLayaut_link {
+  width: 100%;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  gap: 16px;
+  padding: 0px 16px;
+  border-radius: 8px;
+  color: #9DA4AE;
+  font-weight: 600;
+  font-size: 15px;
+  line-height: 24px;
+}
+
+.UseLayaut_link:hover {
+  background: #FFFFFF0A;
+}
+
+.asaid_p {
+  width: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 19.92px;
+  color: #9DA4AE;
+}
+
+.pading {
+  padding: 20px 0;
+}
+
+.UseLayaut_up_logo {
+  width: 230px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+}
+
+.UseLayaut_up_logo_left {
+  display: flex;
+  gap: 10px;
+  margin-left: 5px;
+}
+
+.UseLayaut_up_logo_left_img {
+  width: 100%;
+  height: 100%;
+}
+
+.UseLayaut_up_logo_left_p {
+  width: 72px;
+  height: 40px;
+  flex-wrap: wrap;
+}
+
+.UseLayaut_up_logo_left_h4 {
+  font-weight: 900;
+  font-size: 25px;
+  color: #FFFFFF;
+}
+
+
+
+.UseLayaut_icon {
+
+  font-size: 30px;
+  color: #9DA4AE;
+}
+
+.submenu {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.submenu_link {
+  width: 100%;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 21px;
+  color: #6C737F;
+}
+
+.submenu_link_dot {
+  width: 25px;
+  height: 25px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 15px;
+  color: #6366F1;
+}
+
+.submenu_link:hover {
+  color: #FFFFFF;
+}
+
+.submenu_link:hover .submenu_link_dot {
+  border-radius: 50%;
+  border: 1px solid #6366F1 ;
+  opacity: 1;
+}
+
+
+.listB {
+  display: none;
+}

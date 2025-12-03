@@ -1,0 +1,395 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+
+.Crypto_main {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.Crypto_main_up {
+  width: 100%;
+  display: flex;
+  gap: 24px;
+}
+
+.Crypto_main_up_left {
+  width: 100%;
+  height: 297px;
+  flex: 1;
+}
+
+.Crypto_main_up_rift {
+  overflow: hidden;
+}
+
+.Crypto_main_bottom {
+  width: 100%;
+  display: flex;
+  gap: 24px;
+}
+
+.Crypto_main_bottom_left {
+  flex: 3;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.Crypto_main_bottom_rift {
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.Crypto_main_up_left_header {
+  display: flex;
+  justify-content: space-between;
+  padding: 30px 24px 0 24px;
+}
+
+.Crypto_main_up_left_header_heading_h4 {
+  font-weight: 700;
+  font-size: 17px;
+  line-height: 20px;
+}
+
+.Crypto_main_up_left_header_heading {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.Crypto_main_up_left_header_heading_span {
+  color: #6C737F;
+}
+
+.paragrf_gry {
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 14px;
+  line-height: 21.98px;
+  letter-spacing: 0%;
+  vertical-align: middle;
+  color: #6C737F;
+}
+
+.Crypto_main_left_header_dots {
+  font-size: 20px;
+  color: #6C737F;
+}
+
+
+
+
+
+
+.Crypto_main_up_left_bottom {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 15px 17px;
+}
+
+.Crypto_main_up_left_bottom_b {
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 21px;
+  color: #111927;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.Crypto_main_up_left_bottom_span {
+  display: flex;
+  align-items: center;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 21px;
+  color: #10B981;
+}
+
+.Crypto_main_up_left_bottom_icon {
+  width: 20px;
+  height: 20px;
+}
+
+.Crypto_main_up_beetwen_bottom_span {
+  display: flex;
+  align-items: center;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 21px;
+  color: #F04438;
+}
+
+.Crypto_main_bottom_left_up {
+  height: 437px;
+}
+
+.Crypto_main_bottom_left_up_main {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 23px;
+  padding: 0 20px;
+}
+
+.Crypto_main_bottom_left_up_main_list {
+  height: 260px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.Crypto_main_bottom_left_up_main_list_titl {
+  height: 70px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.Crypto_main_bottom_left_up_main_list_titl_h3 {
+  font-weight: 700;
+  font-size: 33px;
+  line-height: 40px;
+}
+
+.Crypto_main_bottom_left_up_main_list_ul {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.Crypto_main_bottom_left_up_hr {
+  height: 2px;
+  background-color: #F2F4F7;
+  border: none;
+  margin-top: 15px;
+}
+
+.Crypto_main_bottom_left_up_footer {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 0 8px 8px;
+}
+
+.Crypto_main_bottom_left_up_footer_button {
+  width: 140px;
+  height: 37px;
+  border: none;
+  background-color: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  font-weight: 600;
+  font-size: 13px;
+  line-height: 22px;
+  cursor: pointer;
+}
+
+.Crypto_main_bottom_left_up_footer_button:active {
+  background-color: #1119270A;
+
+}
+
+.icon {
+  font-size: 20px;
+  line-height: 22px;
+
+}
+
+.Crypto_main_bottom_left_bottom {
+  height: 258px;
+}
+
+.Crypto_main_bottom_left_bottom_header {
+  padding: 20px;
+}
+
+.Crypto_main_bottom_left_bottom_main {
+  width: 100%;
+}
+
+.Crypto_main_bottom_left_bottom_main_ul {
+  width: 100%;
+}
+
+.Crypto_main_bottom_left_bottom_main_li {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 2px solid #F2F4F7;
+  padding: 14px 0;
+}
+
+.Crypto_main_bottom_left_bottom_main_li_left {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  padding-left: 20px;
+}
+
+.Crypto_main_bottom_left_bottom_main_li_left_circul_green {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #10B9810A;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.Crypto_main_bottom_left_bottom_main_li_left_circul_red {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #F044380A;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+}
+
+.Crypto_main_bottom_left_bottom_main_li_icon_green {
+  font-size: 20px;
+  color: #10B981;
+}
+
+.Crypto_main_bottom_left_bottom_main_li_icon_red {
+  font-size: 20px;
+  color: #F04438;
+}
+
+.Crypto_main_bottom_left_bottom_main_li_green {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 21px;
+  color: #10B981;
+  padding-right: 20px;
+}
+
+.Crypto_main_bottom_left_bottom_main_li_red {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 21px;
+  color: #F04438;
+  padding-right: 20px;
+}
+
+.Crypto_main_bottom_rift_up {
+  height: 384px;
+  padding: 16px;
+}
+
+.Crypto_main_bottom_rift_up_main {
+  height: 280px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.Crypto_main_bottom_rift_up_main_forom {
+  width: 100%;
+  height: 55px;
+  border: 1px solid #E5E7EB;
+  border-radius: 8px;
+  display: flex;
+  align-items: end;
+  padding: 6px;
+}
+
+.Crypto_main_bottom_rift_up_main_from_labl {
+  display: flex;
+  flex-direction: column;
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 20px;
+  color: #6C737F;
+  padding: 3px;
+}
+
+.Crypto_main_bottom_rift_up_main_from_input {
+  width: 100%;
+  height: 24px;
+  outline: none;
+  border: none;
+}
+
+.Crypto_main_bottom_rift_up_main_from_img {
+  width: 24px;
+  height: 24px;
+}
+
+.Crypto_main_bottom_rift_up_main_from_icon {
+  width: 100%;
+  height: 20px;
+  color: #6C737F;
+  transform: rotate(90deg);
+}
+
+.Crypto_main_bottom_rift_up_main_forom_button {
+  width: 100%;
+  height: 48px;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 26px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  background-color: #6366F1;
+  color: #FFFFFF;
+}
+
+.Crypto_main_bottom_rift_bottom {
+  height: 308px;
+}
+
+.Crypto_main_bottom_rift_bottom {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  text-align: center;
+  padding: 23px 50px;
+}
+
+.Crypto_main_bottom_rift_bottom_img {
+  width: 110px;
+  height: 100px;
+}
+
+.Crypto_main_bottom_rift_bottom_p {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 21px;
+  color: #111927;
+}
+
+.Crypto_main_bottom_rift_bottom_button {
+  width: 40%;
+  height: 40px;
+  border-radius: 12px;
+  border: none;
+  background-color: #6366F1;
+  color: #FFFFFF;
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 24px;
+  cursor: pointer;
+}

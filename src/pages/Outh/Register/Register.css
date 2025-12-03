@@ -1,0 +1,158 @@
+/* 
+.register_input {
+  width: 100%;
+  height: 55px;
+  border-radius: 8px;
+  border: 1px solid #E5E7EB;
+  outline: none;
+  font-size: 14px;
+  padding-left: 12px;
+  margin-bottom: 4px;
+}
+
+.register_input::placeholder {
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 20.13px;
+}
+
+
+.input_titl {
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 19.92px;
+  padding-left: 14px;
+  margin-bottom: 8px;
+  color: #F04438;
+  opacity: 0;
+}
+
+
+.Register {
+  width: 100%;
+  height: 48px;
+  border-radius: 12px;
+  border: none;
+  font-weight: 600;
+  font-size: 15px;
+  line-height: 26.25px;
+  text-align: center;
+  cursor: pointer;
+  box-shadow: 0px 1px 5px 0px #00000014;
+  background-color: #6366F1;
+  color: #FFFFFF;
+  margin-bottom: 28px;
+}
+
+.setting {
+  width: 44px;
+  height: 44px;
+  position: absolute;
+  right: 32px;
+  bottom: 32px;
+  border-radius: 50%;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  background-color: #6366F1;
+}
+
+.checkBox {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 21.98px;
+}
+
+.checkBox_input {
+  width: 16px;
+  height: 16px;
+} */
+
+
+.register_input {
+  width: 100%;
+  height: 55px;
+  border-radius: 8px;
+  border: 1px solid #E5E7EB;
+  outline: none;
+  font-size: 14px;
+  padding-left: 12px;
+  margin-bottom: 4px;
+}
+
+.register_input::placeholder {
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 20.13px;
+}
+
+.input_titl {
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 19.92px;
+  padding-left: 14px;
+  margin-bottom: 8px;
+  color: #F04438;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.error_input {
+  border: 1px solid #F04438;
+  color: #F04438;
+}
+
+.show {
+  opacity: 1;
+}
+
+.Register {
+  width: 100%;
+  height: 48px;
+  border-radius: 12px;
+  border: none;
+  font-weight: 600;
+  font-size: 15px;
+  line-height: 26.25px;
+  text-align: center;
+  cursor: pointer;
+  box-shadow: 0px 1px 5px 0px #00000014;
+  background-color: #6366F1;
+  color: #FFFFFF;
+  margin-bottom: 28px;
+}
+
+.setting {
+  width: 44px;
+  height: 44px;
+  position: absolute;
+  right: 32px;
+  bottom: 32px;
+  border-radius: 50%;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  background-color: #6366F1;
+}
+
+.checkBox {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 21.98px;
+}
+
+.checkBox_input {
+  width: 16px;
+  height: 16px;
+}
+
+.checkbox_error p,
+.checkbox_error a {
+  color: #F04438;
+}

@@ -1,0 +1,549 @@
+.gray_p {
+  font-weight: 500;
+  font-size: 13px;
+  line-height: 22px;
+  color: #6C737F;
+}
+
+.Account_General {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+
+.Account_General_card {
+  width: 100%;
+  padding: 20px;
+  display: flex;
+}
+
+.Account_General_card_left {
+  flex: 1;
+}
+
+.Account_General_card_rift {
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 23px;
+}
+
+.Account_General_card_rift_user {
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  gap: 27px;
+}
+
+.Account_General_card_rift_user_img_circul {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px dashed #D2D6DB;
+  overflow: hidden;
+}
+
+.Account_General_card_rift_user_img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+}
+
+.Account_General_card_rift_form {
+  width: 100%;
+  height: 55px;
+  display: flex;
+}
+
+.Account_General_card_rift_form_input {
+  width: 100%;
+  height: 55px;
+  border-radius: 8px;
+  border: 1px solid #E5E7EB;
+}
+
+.Account_General_card_rift_form_button {
+  width: 100px;
+  border: none;
+  background-color: transparent;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 13px;
+  line-height: 21px;
+  color: #111927;
+}
+
+.Account_General_card_rift_item {
+  display: flex;
+  justify-content: space-between;
+}
+
+.Account_General_card_rift_hr {
+  border: 1px solid #F2F4F7;
+}
+
+.Account_General_card_rift_bottom_button {
+  width: 145px;
+  height: 43px;
+  border: 1px solid #F0443880;
+  border-radius: 12px;
+  color: #F04438;
+  background-color: transparent;
+  cursor: pointer;
+}
+
+
+/* Billing start */
+
+.Billing_main_up {
+  padding: 16px;
+}
+
+.Billing_main_up_carts {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 23px;
+  padding: 19px 0;
+}
+
+.Billing_main_up_carts_cart {
+  width: 420px;
+  height: 190px;
+  border-radius: 20px;
+  border: 1px solid #F2F4F7;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 30px 25px;
+}
+
+.Billing_main_up_carts_cart_vektor {
+  width: 28px;
+  height: 23px;
+  border-radius: 3px;
+  transform: rotate(-27deg) skew(40deg);
+  background-color: #6366F1;
+}
+
+.Billing_main_up_carts_cart_balance {
+  font-weight: 700;
+  font-size: 23px;
+  line-height: 28px;
+}
+
+.Billing_main_up_carts_cart_bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.Billing_main_up_carts_cart .Link {
+  display: none;
+  cursor: pointer;
+  text-decoration: underline transparent;
+}
+
+.Billing_main_up_carts_cart:hover {
+  border: 1px solid #6366F1;
+}
+
+.Billing_main_up_carts_cart:hover .Link {
+  display: block;
+}
+
+.Billing_main_up_hr {
+  width: 100%;
+  border: 1px solid #F2F4F7;
+}
+
+.Billing_main_up_table {
+  width: 100%;
+  height: 189px;
+  border-radius: 8px;
+  border: 1px solid #F2F4F7;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  margin: 16px 0;
+}
+
+.Billing_main_up_table_li {
+  width: 100%;
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  border-bottom: 1px solid #F2F4F7;
+}
+
+.Billing_main_up_table_li_b {
+  width: 203px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  padding-left: 30px;
+}
+
+.Billing_main_up_footer {
+  width: 100%;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: end;
+}
+
+.Billing_main_up_footer_button {
+  width: 131px;
+  height: 40px;
+  border: none;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 24px;
+  cursor: pointer;
+  background-color: #6366F1;
+  color: #FFFFFF;
+}
+
+.Billing_main_bottom {
+  margin-top: 20px;
+}
+
+.pading {
+  padding: 16px 0 16px 20px;
+}
+
+.Billing_main_bottom_table {
+  width: 100%;
+}
+
+.Billing_main_bottom_table_header {
+  width: 100%;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  background-color: #F8F9FA;
+}
+
+.Billing_main_bottom_table_header_h4 {
+  flex: 2;
+  height: 42px;
+  padding-left: 16px;
+  display: flex;
+  align-items: center;
+}
+
+.Billing_main_bottom_table_header_h4_2 {
+  flex: 3;
+}
+
+.Billing_main_bottom_table_list {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.Billing_main_bottom_table_list {
+  padding: 16px;
+}
+
+.Billing_main_bottom_table_list_day {
+  flex: 2;
+}
+
+
+.Billing_main_bottom_table_list_rif {
+  flex: 3;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.Billing_main_bottom_table_list_link {
+  color: #111927 !important;
+  text-decoration-color: #111927 !important;
+}
+
+/* Billing end */
+
+/* Team star */
+.AccountTeam_hrader {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 35px 24px;
+}
+
+.AccountTeam_hrader_sendGmail {
+  width: 60%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.AccountTeam_hrader_sendGmail_input {
+  width: 80%;
+  height: 55px;
+  border: 1px solid #E5E7EB;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 6px 12px;
+}
+
+.AccountTeam_hrader_sendGmail_input {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+}
+
+.AccountTeam_hrader_sendGmail_input_p {
+  font-weight: 500;
+  font-size: 11px;
+  line-height: 20px;
+  color: #6C737F;
+}
+
+.AccountTeam_hrader_sendGmail_input_bottom {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.AccountTeam_hrader_sendGmail_input_bottom_envelope {
+  width: 23px;
+  height: 23px;
+  color: #6C737F;
+}
+
+.AccountTeam_hrader_sendGmail_input_bottom_input {
+  border: none;
+  outline: none;
+}
+
+.AccountTeam_hrader_sendGmail_buton {
+  width: 115px;
+  height: 40px;
+  border-radius: 12px;
+  border: none;
+  color: #FFFFFF;
+  background-color: #6366F1;
+  cursor: pointer;
+}
+
+.AccountTeam_list {
+  width: 100%;
+}
+
+.AccountTeam_list_header {
+  width: 100%;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  background-color: #F8F9FA;
+}
+
+.AccountTeam_list_header_h4_1 {
+  flex: 3;
+  padding-left: 16px;
+}
+
+.AccountTeam_list_header_h4_2 {
+  flex: 2;
+}
+
+.AccountTeam_list_li {
+  height: 74px;
+  display: flex;
+  align-items: center;
+}
+
+.AccountTeam_list_li_left {
+  flex: 3;
+  display: flex;
+  gap: 10px;
+  padding-left: 16px;
+}
+
+.AccountTeam_list_li_left_img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+
+.AccountTeam_list_beetwan {
+  flex: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.AccountTeam_list_beetwan_icon {
+  margin-right: 16px;
+}
+
+.hr {
+  border: 1px solid #F2F4F7;
+}
+
+/* Team end */
+
+/*  Notifications start */
+.AccountNotifications {
+  padding: 10px 20px;
+}
+
+.AccountNotifications_up {
+  width: 100%;
+  display: flex;
+}
+
+.AccountNotifications_up_title {
+  flex: 2;
+  padding-top: 10px;
+}
+
+.AccountNotifications_up_section {
+  flex: 5;
+}
+
+.AccountNotifications_up_section_li {
+  height: 80px;
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  padding-top: 10px;
+}
+
+.AccountNotifications_up_section_li_paragrf {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+
+/* Notifications end  */
+
+
+/* Security start */
+
+.AccountSecurity {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.blu {
+  color: #6366F1;
+}
+
+.AccountSecurity_carts {
+  padding: 32px 24px;
+}
+
+.AccountSecurity_carts_title {
+  width: 100%;
+  padding-bottom: 16px;
+}
+
+.AccountSecurity_carts_main {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+.AccountSecurity_carts_main_cart {
+  border: 1px solid #F2F4F7;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 13px;
+  flex: 1;
+  padding: 35px 25px;
+}
+
+.AccountSecurity_carts_main_cart_indicator {
+  color: #F04438;
+}
+
+.AccountSecurity_carts_main_cart_indicator_dot {
+  font-weight: 900;
+}
+
+.padding_bottom {
+  padding-bottom: 35px;
+}
+
+.AccountSecurity_carts_main_cart_button {
+  width: 111px;
+  height: 42px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 24px;
+  color: #6366F1;
+  border: 1px solid #6366F180;
+  background-color: transparent;
+  cursor: pointer;
+}
+
+.AccountSecurity_table_header {
+  width: 100%;
+  padding: 32px 24px 19px 24px;
+}
+
+.AccountSecurity_table_up {
+  width: 100%;
+  height: 42px;
+  background-color: #F8F9FA;
+  display: flex;
+  align-items: center;
+  padding: 0 16px;
+}
+
+.AccountSecurity_table_h4 {
+  flex: 3;
+}
+
+.AccountSecurity_table_h4_beetwen {
+  flex: 2;
+}
+
+.AccountSecurity_table_row {
+  height: 74px;
+  display: flex;
+  align-items: center;
+  padding: 0 16px;
+}
+
+.AccountSecurity_table_row_b {
+  display: flex;
+  flex-direction: column;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 21px;
+}
+
+.AccountSecurity_table_row_span {
+    font-weight: 400;
+  font-size: 14px;
+  line-height: 21px;
+}
+
+/* Security end */

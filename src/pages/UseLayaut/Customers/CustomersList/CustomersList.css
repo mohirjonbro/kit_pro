@@ -1,0 +1,157 @@
+.CustomersList {
+  width: 100%;
+  padding: 24px 16px;
+}
+
+.CustomersList_header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.CustomersList_header_titl {
+  width: 187px;
+  height: 84px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.CustomersList_header_h2 {
+  width: 100%;
+  height: 40px;
+  font-weight: 700;
+  font-size: 33px;
+  line-height: 40px;
+}
+
+.CustomersList_header_titl_buttons {
+  width: 100%;
+  height: 37px;
+  display: flex;
+  align-items: center;
+}
+
+.CustomersList_header_Import {
+  width: 90px;
+  height: 37px;
+  font-weight: 600;
+  font-size: 13px;
+  line-height: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.CustomersList_header_Import_icon {
+  width: 18px;
+  height: 18px;
+}
+
+
+.CustomersList_header_button {
+  width: 100px;
+  height: 40px;
+  border: none;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: #FFFFFF;
+  background-color: #6366F1;
+  cursor: pointer;
+}
+
+.CustomersList_main_search {
+  border: none;
+  /* Boshidan borderni olib tashlaydi */
+  outline: none;
+  /* Fokus paytidagi outline yo‘q */
+  box-shadow: none;
+  /* Fokusdagi soyani olib tashlaydi */
+  background: transparent;
+  font-size: 14px;
+  width: 100%;
+  padding: 8px;
+}
+
+.CustomersList_main_search:focus {
+  border: none;
+  outline: none;
+  box-shadow: none;
+}
+
+.CustomersList_main_up {
+  width: 100%;
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.CustomersList_main_search_wrapper {
+  flex: 6;
+  height: 55px;
+  border: 1px solid #E5E7EB;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-left: 10px;
+}
+
+.CustomersList_main_search_icon {
+  width: 24px;
+  height: 24px;
+  color: #6C737F;
+}
+
+.CustomersList_main_sort {
+  flex: 1;
+  height: 55px;
+  border: 1px solid #E5E7EB;
+  border-radius: 8px;
+  display: flex;
+  align-items: end;
+}
+
+.CustomersTablePen {
+  width: 24px;
+  height: 24px;
+  color: #6C737F;
+}
+
+.CustomersTableArr {
+  width: 20px;
+  height: 20px;
+  color: #6C737F;
+  margin-left: 15px;
+}
+
+.circl {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+}
+
+.CustomersTableB {
+  display: flex;
+  flex-direction: column;
+}
+
+.CustomersTableSpan {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 21px;
+  color: #6C737F;
+}
+
+.userImg {
+  display: flex;
+}
